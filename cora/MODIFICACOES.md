@@ -13,7 +13,7 @@ autor do Downtify; as mudanças abaixo são nossas e seguem a mesma licença.
 | Idioma | Interface inteira em português do Brasil, com frases próprias. |
 | Visual | Tema "Vitrola" (anos 60/70): toca-discos com braço e agulha que descem quando a música toca, capas como discos, paleta e tipografia próprias, novo logotipo e ícones. |
 | Quiz de gosto | Quiz por pessoa (gêneros, artistas, épocas, com exemplos) que alimenta sugestões e um download semanal automático. |
-| Biblioteca por pessoa | Cada conta vê a própria biblioteca. |
+| Biblioteca por pessoa | Opção para cada conta ver só a própria biblioteca (Configurações, desligada por padrão). |
 | Convites | Página de boas-vindas personalizada por link (`/convite/<código>`), que leva ao quiz. |
 | Avisos | Resumo diário das músicas novas de cada pessoa, entregue a um webhook seu (veja [AVISOS_WEBHOOK.md](AVISOS_WEBHOOK.md)). |
 | Instalação | Exemplo de servidor com Docker e Caddy em `deploy/`. |
