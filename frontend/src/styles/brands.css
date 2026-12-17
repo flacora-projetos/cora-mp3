@@ -1,0 +1,910 @@
+/*
+ * Corá MP3 Revival: the visual directions, as values for the tokens
+ * of tokens.css. <html data-brand="disco|visor|mini|vitrola"> picks one (see
+ * brand/index.js); each has the app's dark, grey and light themes.
+ * brand.test.js checks the contrast of every one of them.
+ */
+@import '@fontsource-variable/unbounded';
+@import '@fontsource-variable/onest';
+@import '@fontsource-variable/handjet';
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource-variable/anybody/wdth.css';
+@import '@fontsource-variable/hanken-grotesk';
+@import '@fontsource-variable/fraunces/soft.css';
+@import '@fontsource-variable/jost';
+
+/* ---- Disco Gravado: a burned CD. Neutral silver-blacks, so the only
+   colour is the light on the disc. ---- */
+:root[data-brand='disco'] {
+  --f-sans: 'Onest Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display: 'Unbounded Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display-tracking: -0.015em;
+  --f-display-adjust: 0.5;
+  --c-bg: #121317;
+  --c-side: #16171c;
+  --c-surface: #1b1c22;
+  --c-surface-2: #23252c;
+  --c-raised: #30323b;
+  --c-line: #23252c;
+  --c-line-2: #292b33;
+  --c-line-3: #353842;
+  --c-text: #f2f3f7;
+  --c-text-2: #d9dbe3;
+  --c-text-3: #bcbfca;
+  --c-muted: #a0a4b1;
+  --c-faint: #868a98;
+  --c-accent: #ff5fa2;
+  --c-accent-hi: #ff8abb;
+  --c-on-accent: #2b0214;
+  --c-danger: #ff7a52;
+  --c-warn: #f0bd4f;
+  --c-glass: rgb(27 28 34 / 0.88);
+  --c-invert: #f2f3f7;
+  --c-on-invert: #121317;
+  --c-peak: #ffd25e;
+}
+:root[data-brand='disco'][data-theme='grey'] {
+  --c-bg: #2d2f36;
+  --c-side: #292b31;
+  --c-surface: #34363e;
+  --c-surface-2: #3b3e47;
+  --c-raised: #474a54;
+  --c-line: #3a3d45;
+  --c-line-2: #40434c;
+  --c-line-3: #4b4e59;
+  --c-text: #eceef3;
+  --c-text-2: #d8dae2;
+  --c-text-3: #c5c8d2;
+  --c-muted: #b4b8c4;
+  --c-faint: #a0a4b1;
+  --c-accent: #ff8fbe;
+  --c-accent-hi: #ffadcf;
+  --c-danger: #ff9a7a;
+  --c-glass: rgb(52 54 62 / 0.9);
+  --c-invert: #eceef3;
+  --c-on-invert: #2d2f36;
+}
+:root[data-brand='disco'][data-theme='light'] {
+  --c-bg: #eceef3;
+  --c-side: #f6f7fa;
+  --c-surface: #f9fafc;
+  --c-surface-2: #e3e6ed;
+  --c-raised: #d7dbe4;
+  --c-line: #dbdfe7;
+  --c-line-2: #d3d7e1;
+  --c-line-3: #c3c8d4;
+  --c-text: #15161b;
+  --c-text-2: #2a2c34;
+  --c-text-3: #40434e;
+  --c-muted: #545866;
+  --c-faint: #6e7382;
+  --c-accent: #bd1260;
+  --c-accent-hi: #980b4b;
+  --c-on-accent: #ffffff;
+  --c-danger: #b33a10;
+  --c-warn: #8f5d00;
+  --c-glass: rgb(249 250 252 / 0.9);
+  --c-invert: #15161b;
+  --c-on-invert: #ffffff;
+  --c-peak: #e0a100;
+}
+
+/* ---- Visor Azul: the pen-drive player with the blue backlight. ---- */
+:root[data-brand='visor'] {
+  --f-sans: 'Instrument Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display: 'Handjet Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display-tracking: 0;
+  --f-display-adjust: 0.5;
+  --c-bg: #0a1030;
+  --c-side: #0d143b;
+  --c-surface: #121a49;
+  --c-surface-2: #19235a;
+  --c-raised: #26326f;
+  --c-line: #19224f;
+  --c-line-2: #202a60;
+  --c-line-3: #2d3978;
+  --c-text: #eef3ff;
+  --c-text-2: #d5def9;
+  --c-text-3: #b9c6ee;
+  --c-muted: #a3b2e2;
+  --c-faint: #8797cd;
+  --c-accent: #73baff;
+  --c-accent-hi: #9fd0ff;
+  --c-on-accent: #061233;
+  --c-danger: #ff8d84;
+  --c-warn: #f5c45e;
+  --c-glass: rgb(18 26 73 / 0.9);
+  --c-invert: #eef3ff;
+  --c-on-invert: #0a1030;
+  --c-peak: #ffffff;
+}
+:root[data-brand='visor'][data-theme='grey'] {
+  --c-bg: #2a3154;
+  --c-side: #262c4d;
+  --c-surface: #313960;
+  --c-surface-2: #39426c;
+  --c-raised: #465081;
+  --c-line: #38406a;
+  --c-line-2: #3e4773;
+  --c-line-3: #4b5586;
+  --c-muted: #bac4e6;
+  --c-faint: #a6b1d8;
+  --c-accent: #93caff;
+  --c-accent-hi: #b5dbff;
+  --c-danger: #ffa69f;
+  --c-glass: rgb(49 57 96 / 0.9);
+  --c-on-invert: #2a3154;
+}
+:root[data-brand='visor'][data-theme='light'] {
+  --c-bg: #e4ecfd;
+  --c-side: #f1f5ff;
+  --c-surface: #f7f9ff;
+  --c-surface-2: #d8e3fb;
+  --c-raised: #c8d7f7;
+  --c-line: #cfdcf6;
+  --c-line-2: #c6d4f2;
+  --c-line-3: #b2c4ea;
+  --c-text: #0a1030;
+  --c-text-2: #1c2552;
+  --c-text-3: #303b6e;
+  --c-muted: #45507f;
+  --c-faint: #5d6996;
+  --c-accent: #1747c9;
+  --c-accent-hi: #10359c;
+  --c-on-accent: #ffffff;
+  --c-danger: #b3261e;
+  --c-warn: #875800;
+  --c-glass: rgb(247 249 255 / 0.9);
+  --c-invert: #0a1030;
+  --c-on-invert: #ffffff;
+  --c-peak: #1747c9;
+}
+
+/* ---- Mini System: the fluorescent display behind smoked glass. ---- */
+:root[data-brand='mini'] {
+  --f-sans: 'Hanken Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display: 'Anybody Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display-tracking: -0.02em;
+  --f-display-stretch: 125%;
+  --f-display-adjust: 0.5;
+  --c-bg: #0d1415;
+  --c-side: #10191a;
+  --c-surface: #152021;
+  --c-surface-2: #1c2a2c;
+  --c-raised: #283a3c;
+  --c-line: #1b282a;
+  --c-line-2: #213133;
+  --c-line-3: #2d4143;
+  --c-text: #ecf5f4;
+  --c-text-2: #d0dfde;
+  --c-text-3: #b3c5c4;
+  --c-muted: #97abaa;
+  --c-faint: #7d9190;
+  --c-accent: #45e0cf;
+  --c-accent-hi: #7bece0;
+  --c-on-accent: #02211e;
+  --c-danger: #ff8a66;
+  --c-warn: #f2bf55;
+  --c-glass: rgb(21 32 33 / 0.9);
+  --c-invert: #ecf5f4;
+  --c-on-invert: #0d1415;
+  --c-peak: #ff6a3d;
+}
+:root[data-brand='mini'][data-theme='grey'] {
+  --c-bg: #2b3436;
+  --c-side: #272f31;
+  --c-surface: #323c3e;
+  --c-surface-2: #394547;
+  --c-raised: #455355;
+  --c-line: #384345;
+  --c-line-2: #3e4a4c;
+  --c-line-3: #4a585a;
+  --c-muted: #aebdbd;
+  --c-faint: #9aabab;
+  --c-danger: #ffa78b;
+  --c-glass: rgb(50 60 62 / 0.9);
+  --c-on-invert: #2b3436;
+}
+:root[data-brand='mini'][data-theme='light'] {
+  --c-bg: #e6ebee;
+  --c-side: #f2f5f7;
+  --c-surface: #f8fafb;
+  --c-surface-2: #dbe3e7;
+  --c-raised: #cdd7dc;
+  --c-line: #d3dce0;
+  --c-line-2: #cad4d9;
+  --c-line-3: #b7c4ca;
+  --c-text: #0f1a1c;
+  --c-text-2: #243235;
+  --c-text-3: #394a4e;
+  --c-muted: #4b5c61;
+  --c-faint: #64757a;
+  --c-accent: #006a80;
+  --c-accent-hi: #005163;
+  --c-on-accent: #ffffff;
+  --c-danger: #b5370e;
+  --c-warn: #875800;
+  --c-glass: rgb(248 250 251 / 0.9);
+  --c-invert: #0f1a1c;
+  --c-on-invert: #ffffff;
+  --c-peak: #d9481a;
+}
+
+/* Its pixel zero has a slash and reads as an 8: numbers use the text font. */
+:root[data-brand='visor'] .text-display.tabular {
+  font-family: var(--f-sans);
+}
+
+/* ---- Visor: the Home panel is the screen itself, backlight on. The
+   tokens are swapped inside it, so everything in it stays readable. ---- */
+:root[data-brand='visor'] [data-brand-stage] {
+  --c-surface: #5aa6ff;
+  --c-bg: #d9eaff;
+  --c-line-2: #8cc3ff;
+  --c-line-3: #2d6fd0;
+  --c-text: #050d2b;
+  --c-muted: #0d1c4d;
+  --c-faint: #132357;
+  --c-accent: #0a1030;
+  --c-accent-hi: #1c2a6b;
+  --c-on-accent: #d9eaff;
+  --c-danger: #5c0800;
+  --c-spotify: currentColor;
+  --c-deezer: currentColor;
+  --c-src-ytm: currentColor;
+  --c-src-soundcloud: currentColor;
+  color: var(--c-text);
+  background-image: radial-gradient(
+    circle at 1.5px 1.5px,
+    rgb(5 13 43 / 0.13) 1px,
+    transparent 1.2px
+  );
+  background-size: 5px 5px;
+}
+:root[data-brand='visor'] [data-brand-stage] input::placeholder {
+  color: #34457c;
+}
+
+/* ---- The disc: grooves, the light on it, and the hub. ---- */
+.brand-disc {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(
+      circle,
+      rgb(255 255 255 / 0.05) 0 1px,
+      transparent 1px 4px
+    ),
+    radial-gradient(circle, #8f94a3 18%, #c9cdd8 45%, #a5aab8 72%, #7d8291);
+  -webkit-mask: radial-gradient(circle, transparent 7%, #000 7.3%);
+  mask: radial-gradient(circle, transparent 7%, #000 7.3%);
+}
+.brand-disc-light {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 190deg,
+    rgb(255 255 255 / 0) 0deg,
+    #ff5fa2 26deg,
+    #ff9a4d 40deg,
+    #ffe66b 52deg,
+    #58e6a9 66deg,
+    #46b4ff 82deg,
+    #8b7bff 98deg,
+    rgb(255 255 255 / 0) 126deg 186deg,
+    #8b7bff 206deg,
+    #46b4ff 220deg,
+    #58e6a9 234deg,
+    #ffe66b 246deg,
+    #ff9a4d 256deg,
+    #ff5fa2 270deg,
+    rgb(255 255 255 / 0) 300deg
+  );
+  opacity: 0.88;
+  transition: rotate var(--dur-sheet) var(--ease-out-soft);
+}
+.brand-disc-hub {
+  position: absolute;
+  inset: 33%;
+  border-radius: 50%;
+  border: 1px solid rgb(255 255 255 / 0.55);
+  background: rgb(226 229 238 / 0.82);
+  box-shadow: 0 0 0 1px rgb(20 22 30 / 0.18);
+}
+
+/* ---- The level meter: each column is whole and only uncovered, so its
+   blocks never stretch. ---- */
+.brand-meter-column {
+  height: 100%;
+  background: linear-gradient(var(--c-peak) 0 24%, var(--c-accent) 24%);
+  -webkit-mask: repeating-linear-gradient(#000 0 5px, transparent 5px 8px);
+  mask: repeating-linear-gradient(#000 0 5px, transparent 5px 8px);
+  transition: clip-path var(--dur-slow) var(--ease-out-soft);
+}
+
+/* Turned by the song's position: glides between `timeupdate`s. */
+.brand-sleeve-disc .brand-disc-light {
+  transition: rotate 260ms linear;
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-disc-light {
+    rotate: none !important;
+  }
+}
+
+/* ---- Vitrola: a record player in the living room. The colours change
+   with the phase on <html data-fase>, written by tools/fases.mjs. ---- */
+/* fases:inicio */
+:root[data-brand='vitrola'] {
+  --c-bg: #1b130d;
+  --c-side: #201812;
+  --c-surface: #261e17;
+  --c-surface-2: #2f261f;
+  --c-raised: #3e352d;
+  --c-line: #2c241d;
+  --c-line-2: #332b23;
+  --c-line-3: #423a31;
+  --c-text: #f5e9d6;
+  --c-text-2: #dbcfbe;
+  --c-text-3: #c1b6a6;
+  --c-muted: #a79c8e;
+  --c-faint: #887e72;
+  --c-accent: #e8a92a;
+  --c-accent-hi: #eebf5f;
+  --c-on-accent: #100b08;
+  --c-danger: #ff8f6b;
+  --c-warn: #f2c14e;
+  --c-glass: rgb(38 30 23 / 0.9);
+  --c-invert: #f5e9d6;
+  --c-on-invert: #1b130d;
+  --c-peak: #e06a2c;
+}
+:root[data-brand='vitrola'][data-theme='grey'] {
+  --c-bg: #3a2c21;
+  --c-side: #34281e;
+  --c-surface: #43362a;
+  --c-surface-2: #4b3d31;
+  --c-raised: #584a3e;
+  --c-line: #493b30;
+  --c-line-2: #4f4135;
+  --c-line-3: #5c4e42;
+  --c-text: #f6ead8;
+  --c-text-2: #dfd3c2;
+  --c-text-3: #c9bcac;
+  --c-muted: #b2a696;
+  --c-faint: #a59889;
+  --c-accent: #f3c35a;
+  --c-accent-hi: #f6d283;
+  --c-on-accent: #231a14;
+  --c-danger: #ffab8f;
+  --c-warn: #f6d27a;
+  --c-glass: rgb(67 54 42 / 0.9);
+  --c-invert: #f6ead8;
+  --c-on-invert: #3a2c21;
+  --c-peak: #f08a4f;
+}
+:root[data-brand='vitrola'][data-theme='light'] {
+  --c-bg: #e7d3b0;
+  --c-side: #f2e7d4;
+  --c-surface: #f8f2e7;
+  --c-surface-2: #dbc8a6;
+  --c-raised: #d0bc9c;
+  --c-line: #d7c4a3;
+  --c-line-2: #d2be9e;
+  --c-line-3: #c0ad8f;
+  --c-text: #24170c;
+  --c-text-2: #3b2e20;
+  --c-text-3: #534433;
+  --c-muted: #685945;
+  --c-faint: #70604c;
+  --c-accent: #8f3f0a;
+  --c-accent-hi: #723208;
+  --c-on-accent: #ffffff;
+  --c-danger: #a8320c;
+  --c-warn: #865a00;
+  --c-glass: rgb(248 242 231 / 0.9);
+  --c-invert: #24170c;
+  --c-on-invert: #ffffff;
+  --c-peak: #c0571a;
+}
+:root[data-brand='vitrola'][data-fase='63'] {
+  --c-bg: #111111;
+  --c-side: #171717;
+  --c-surface: #1c1c1c;
+  --c-surface-2: #252525;
+  --c-raised: #353534;
+  --c-line: #232323;
+  --c-line-2: #2a2a29;
+  --c-line-3: #3a3a39;
+  --c-text: #f4f2ee;
+  --c-text-2: #d9d7d3;
+  --c-text-3: #bebcb9;
+  --c-muted: #a2a19e;
+  --c-faint: #838280;
+  --c-accent: #ff5a4e;
+  --c-accent-hi: #ff837a;
+  --c-on-accent: #0a0a0a;
+  --c-danger: #ff8f6b;
+  --c-warn: #f2c14e;
+  --c-glass: rgb(28 28 28 / 0.9);
+  --c-invert: #f4f2ee;
+  --c-on-invert: #111111;
+  --c-peak: #f4f2ee;
+}
+:root[data-brand='vitrola'][data-fase='63'][data-theme='grey'] {
+  --c-bg: #2e2e2d;
+  --c-side: #292929;
+  --c-surface: #383837;
+  --c-surface-2: #40403e;
+  --c-raised: #4e4d4c;
+  --c-line: #3e3e3c;
+  --c-line-2: #444342;
+  --c-line-3: #51514f;
+  --c-text: #f3f1ec;
+  --c-text-2: #dbdad5;
+  --c-text-3: #c4c2be;
+  --c-muted: #acaba7;
+  --c-faint: #9a9996;
+  --c-accent: #ff8d84;
+  --c-accent-hi: #ffaaa3;
+  --c-on-accent: #1c1c1b;
+  --c-danger: #ffab8f;
+  --c-warn: #f6d27a;
+  --c-glass: rgb(56 56 55 / 0.9);
+  --c-invert: #f3f1ec;
+  --c-on-invert: #2e2e2d;
+  --c-peak: #f3f1ec;
+}
+:root[data-brand='vitrola'][data-fase='63'][data-theme='light'] {
+  --c-bg: #e9e8e4;
+  --c-side: #f3f2f0;
+  --c-surface: #f8f8f7;
+  --c-surface-2: #dcdbd7;
+  --c-raised: #cfcecb;
+  --c-line: #d8d7d3;
+  --c-line-2: #d1d0cd;
+  --c-line-3: #bebdba;
+  --c-text: #111111;
+  --c-text-2: #2b2b2a;
+  --c-text-3: #454544;
+  --c-muted: #5f5e5d;
+  --c-faint: #6e6d6c;
+  --c-accent: #b8141a;
+  --c-accent-hi: #931015;
+  --c-on-accent: #ffffff;
+  --c-danger: #a8320c;
+  --c-warn: #865a00;
+  --c-glass: rgb(248 248 247 / 0.9);
+  --c-invert: #111111;
+  --c-on-invert: #ffffff;
+  --c-peak: #111111;
+}
+:root[data-brand='vitrola'][data-fase='65'] {
+  --c-bg: #1b130d;
+  --c-side: #201812;
+  --c-surface: #261e17;
+  --c-surface-2: #2f261f;
+  --c-raised: #3e352d;
+  --c-line: #2c241d;
+  --c-line-2: #332b23;
+  --c-line-3: #423a31;
+  --c-text: #f5e9d6;
+  --c-text-2: #dbcfbe;
+  --c-text-3: #c1b6a6;
+  --c-muted: #a79c8e;
+  --c-faint: #887e72;
+  --c-accent: #e8a92a;
+  --c-accent-hi: #eebf5f;
+  --c-on-accent: #100b08;
+  --c-danger: #ff8f6b;
+  --c-warn: #f2c14e;
+  --c-glass: rgb(38 30 23 / 0.9);
+  --c-invert: #f5e9d6;
+  --c-on-invert: #1b130d;
+  --c-peak: #e06a2c;
+}
+:root[data-brand='vitrola'][data-fase='65'][data-theme='grey'] {
+  --c-bg: #3a2c21;
+  --c-side: #34281e;
+  --c-surface: #43362a;
+  --c-surface-2: #4b3d31;
+  --c-raised: #584a3e;
+  --c-line: #493b30;
+  --c-line-2: #4f4135;
+  --c-line-3: #5c4e42;
+  --c-text: #f6ead8;
+  --c-text-2: #dfd3c2;
+  --c-text-3: #c9bcac;
+  --c-muted: #b2a696;
+  --c-faint: #a59889;
+  --c-accent: #f3c35a;
+  --c-accent-hi: #f6d283;
+  --c-on-accent: #231a14;
+  --c-danger: #ffab8f;
+  --c-warn: #f6d27a;
+  --c-glass: rgb(67 54 42 / 0.9);
+  --c-invert: #f6ead8;
+  --c-on-invert: #3a2c21;
+  --c-peak: #f08a4f;
+}
+:root[data-brand='vitrola'][data-fase='65'][data-theme='light'] {
+  --c-bg: #e7d3b0;
+  --c-side: #f2e7d4;
+  --c-surface: #f8f2e7;
+  --c-surface-2: #dbc8a6;
+  --c-raised: #d0bc9c;
+  --c-line: #d7c4a3;
+  --c-line-2: #d2be9e;
+  --c-line-3: #c0ad8f;
+  --c-text: #24170c;
+  --c-text-2: #3b2e20;
+  --c-text-3: #534433;
+  --c-muted: #685945;
+  --c-faint: #70604c;
+  --c-accent: #8f3f0a;
+  --c-accent-hi: #723208;
+  --c-on-accent: #ffffff;
+  --c-danger: #a8320c;
+  --c-warn: #865a00;
+  --c-glass: rgb(248 242 231 / 0.9);
+  --c-invert: #24170c;
+  --c-on-invert: #ffffff;
+  --c-peak: #c0571a;
+}
+:root[data-brand='vitrola'][data-fase='67'] {
+  --c-bg: #1c0f2e;
+  --c-side: #221533;
+  --c-surface: #271a38;
+  --c-surface-2: #302440;
+  --c-raised: #40334f;
+  --c-line: #2e213e;
+  --c-line-2: #352845;
+  --c-line-3: #453853;
+  --c-text: #fff3fb;
+  --c-text-2: #e4d8e2;
+  --c-text-3: #c9bcca;
+  --c-muted: #ada1b1;
+  --c-faint: #8e8195;
+  --c-accent: #ff5cb8;
+  --c-accent-hi: #ff85ca;
+  --c-on-accent: #11091c;
+  --c-danger: #ff8f6b;
+  --c-warn: #f2c14e;
+  --c-glass: rgb(39 26 56 / 0.9);
+  --c-invert: #fff3fb;
+  --c-on-invert: #1c0f2e;
+  --c-peak: #c8f53c;
+}
+:root[data-brand='vitrola'][data-fase='67'][data-theme='grey'] {
+  --c-bg: #3a2a4d;
+  --c-side: #342645;
+  --c-surface: #443456;
+  --c-surface-2: #4c3c5d;
+  --c-raised: #5a4a69;
+  --c-line: #4a3a5b;
+  --c-line-2: #504060;
+  --c-line-3: #5d4e6c;
+  --c-text: #fff2fa;
+  --c-text-2: #e7dae5;
+  --c-text-3: #d0c2d0;
+  --c-muted: #b8aabc;
+  --c-faint: #a698ac;
+  --c-accent: #ff93d0;
+  --c-accent-hi: #ffaedc;
+  --c-on-accent: #23192e;
+  --c-danger: #ffab8f;
+  --c-warn: #f6d27a;
+  --c-glass: rgb(68 52 86 / 0.9);
+  --c-invert: #fff2fa;
+  --c-on-invert: #3a2a4d;
+  --c-peak: #d6f76a;
+}
+:root[data-brand='vitrola'][data-fase='67'][data-theme='light'] {
+  --c-bg: #f6e3f1;
+  --c-side: #faf0f7;
+  --c-surface: #fcf7fb;
+  --c-surface-2: #e9d6e5;
+  --c-raised: #ddcada;
+  --c-line: #e5d2e1;
+  --c-line-2: #dfccdc;
+  --c-line-3: #ccb9ca;
+  --c-text: #24102f;
+  --c-text-2: #3d2946;
+  --c-text-3: #56435e;
+  --c-muted: #705c75;
+  --c-faint: #7c6980;
+  --c-accent: #a3127a;
+  --c-accent-hi: #820e62;
+  --c-on-accent: #ffffff;
+  --c-danger: #a8320c;
+  --c-warn: #865a00;
+  --c-glass: rgb(252 247 251 / 0.9);
+  --c-invert: #24102f;
+  --c-on-invert: #ffffff;
+  --c-peak: #4f7a00;
+}
+:root[data-brand='vitrola'][data-fase='69'] {
+  --c-bg: #0f1c1f;
+  --c-side: #152124;
+  --c-surface: #1a272a;
+  --c-surface-2: #233032;
+  --c-raised: #333f41;
+  --c-line: #212d30;
+  --c-line-2: #283436;
+  --c-line-3: #374345;
+  --c-text: #eef6f4;
+  --c-text-2: #d3dcda;
+  --c-text-3: #b8c2c1;
+  --c-muted: #9ea8a7;
+  --c-faint: #7f898a;
+  --c-accent: #7cc9ec;
+  --c-accent-hi: #9dd7f1;
+  --c-on-accent: #091113;
+  --c-danger: #ff8f6b;
+  --c-warn: #f2c14e;
+  --c-glass: rgb(26 39 42 / 0.9);
+  --c-invert: #eef6f4;
+  --c-on-invert: #0f1c1f;
+  --c-peak: #a6dc8e;
+}
+:root[data-brand='vitrola'][data-fase='69'][data-theme='grey'] {
+  --c-bg: #283a3e;
+  --c-side: #243438;
+  --c-surface: #324347;
+  --c-surface-2: #3a4b4e;
+  --c-raised: #48585b;
+  --c-line: #38494d;
+  --c-line-2: #3e4f52;
+  --c-line-3: #4c5c5f;
+  --c-text: #eef6f4;
+  --c-text-2: #d6dfde;
+  --c-text-3: #bec9c8;
+  --c-muted: #a7b2b2;
+  --c-faint: #9ba7a8;
+  --c-accent: #a3dbf4;
+  --c-accent-hi: #bae4f7;
+  --c-on-accent: #182325;
+  --c-danger: #ffab8f;
+  --c-warn: #f6d27a;
+  --c-glass: rgb(50 67 71 / 0.9);
+  --c-invert: #eef6f4;
+  --c-on-invert: #283a3e;
+  --c-peak: #bfe8ab;
+}
+:root[data-brand='vitrola'][data-fase='69'][data-theme='light'] {
+  --c-bg: #eef2f1;
+  --c-side: #f6f8f7;
+  --c-surface: #fafbfb;
+  --c-surface-2: #e1e5e4;
+  --c-raised: #d3d9d8;
+  --c-line: #dce1e0;
+  --c-line-2: #d6dbda;
+  --c-line-3: #c2c8c7;
+  --c-text: #10201f;
+  --c-text-2: #2b3938;
+  --c-text-3: #455251;
+  --c-muted: #606c6b;
+  --c-faint: #6b7675;
+  --c-accent: #15627c;
+  --c-accent-hi: #114e63;
+  --c-on-accent: #ffffff;
+  --c-danger: #a8320c;
+  --c-warn: #865a00;
+  --c-glass: rgb(250 251 251 / 0.9);
+  --c-invert: #10201f;
+  --c-on-invert: #ffffff;
+  --c-peak: #3c7a30;
+}
+/* fases:fim */
+
+/* Its type: a soft, heavy record-sleeve serif over a 1920s-to-60s
+   geometric sans. */
+:root[data-brand='vitrola'] {
+  --f-sans: 'Jost Variable', 'Segoe UI', system-ui, sans-serif;
+  --f-display: 'Fraunces Variable', Georgia, serif;
+  --f-display-tracking: -0.01em;
+  --f-display-adjust: none;
+}
+:root[data-brand='vitrola'] .text-display {
+  font-variation-settings: 'SOFT' 100;
+}
+/* Numbers always in the text face: tabular and plain. */
+:root[data-brand='vitrola'] .text-display.tabular {
+  font-family: var(--f-sans);
+}
+
+/* A light grain of sleeve cardboard over everything; it never takes a
+   click and is too faint to touch the artwork. */
+:root[data-brand='vitrola'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* The whole page dissolves into the next phase (brand/phase.js). */
+:root[data-brand='vitrola']::view-transition-old(root),
+:root[data-brand='vitrola']::view-transition-new(root) {
+  animation-duration: var(--dur-sheet);
+  animation-timing-function: var(--ease-in-out-soft);
+}
+
+/* ---- The record: black vinyl, fine grooves, a paper label in the
+   phase's colours and a light that stays still while it turns. ---- */
+.brand-record {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(
+      circle,
+      rgb(255 255 255 / 0.045) 0 1px,
+      transparent 1px 3px
+    ),
+    radial-gradient(circle, #1b1a19 30%, #0c0b0a 31%, #15130f 68%, #0a0908);
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.06),
+    0 18px 40px -18px rgb(0 0 0 / 0.7);
+}
+.brand-record-sheen {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 200deg,
+    transparent 0deg,
+    rgb(255 255 255 / 0.16) 22deg,
+    transparent 48deg 180deg,
+    rgb(255 255 255 / 0.12) 202deg,
+    transparent 228deg
+  );
+  -webkit-mask: radial-gradient(circle, transparent 31%, #000 31.5%);
+  mask: radial-gradient(circle, transparent 31%, #000 31.5%);
+  transition: rotate var(--dur-sheet) var(--ease-out-soft);
+}
+.brand-record-label {
+  position: absolute;
+  inset: 31%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--c-bg) 0 5%, transparent 5.5%),
+    radial-gradient(
+      circle,
+      transparent 0 58%,
+      var(--c-peak) 58% 66%,
+      transparent 66%
+    ),
+    var(--c-accent);
+}
+
+/* ---- Now playing: the turntable. ---- */
+.brand-turntable {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 22px;
+  border: 1px solid var(--c-line-2);
+  background:
+    radial-gradient(
+      circle at 30% 20%,
+      rgb(255 255 255 / 0.06),
+      transparent 60%
+    ),
+    var(--c-surface-2);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.brand-turntable .brand-record {
+  position: absolute;
+  top: 8%;
+  left: 4%;
+  width: 84%;
+  transition: rotate 260ms linear;
+}
+.brand-record-still {
+  pointer-events: none;
+  background: none;
+  box-shadow: none;
+}
+.brand-record-cover {
+  position: absolute;
+  inset: 27%;
+  overflow: hidden;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgb(0 0 0 / 0.5);
+}
+.brand-record-cover > * {
+  width: 100%;
+  height: 100%;
+}
+/* The spindle through the label. */
+.brand-record-cover::after {
+  content: '';
+  position: absolute;
+  inset: 46.5%;
+  border-radius: 50%;
+  background: #d8d3ca;
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.45);
+}
+.brand-tonearm {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.brand-tonearm-arm {
+  transform-box: view-box;
+  transform-origin: 92px 10px;
+  rotate: -4deg;
+  transition: rotate var(--dur-sheet) var(--ease-drawer);
+}
+.brand-tonearm.is-down .brand-tonearm-arm {
+  rotate: 24deg;
+}
+.brand-tonearm-base {
+  fill: var(--c-raised);
+  stroke: var(--c-line-3);
+}
+.brand-tonearm-edge,
+.brand-tonearm-rod {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.brand-tonearm-edge {
+  stroke: rgb(0 0 0 / 0.45);
+  stroke-width: 4;
+}
+.brand-tonearm-rod {
+  stroke: #d9d4cb;
+  stroke-width: 2;
+}
+.brand-tonearm-head {
+  fill: #d9d4cb;
+  stroke: rgb(0 0 0 / 0.45);
+  stroke-width: 0.8;
+}
+
+/* ---- Home: the tuning dial of the phases. ---- */
+.brand-dial {
+  background:
+    linear-gradient(rgb(255 255 255 / 0.05), rgb(0 0 0 / 0.08)), var(--c-bg);
+}
+.brand-dial:has(input:focus-visible) {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+.brand-dial-strip {
+  border-radius: 99px;
+  background: linear-gradient(
+    90deg,
+    #f4f2ee 0 8%,
+    #ff5a4e 8% 17%,
+    #e8a92a 17% 41%,
+    #e06a2c 41% 58%,
+    #ff5cb8 58% 66%,
+    #c8f53c 66% 75%,
+    #7cc9ec 75% 92%,
+    #a6dc8e 92%
+  );
+  opacity: 0.85;
+}
+.brand-dial-needle {
+  width: 3px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--c-accent);
+  box-shadow: 0 0 10px var(--c-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-record,
+  .brand-record-sheen {
+    rotate: none !important;
+  }
+}

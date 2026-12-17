@@ -1,0 +1,46 @@
+# Corá MP3 — exemplo de instalação num servidor, atrás do Caddy (HTTPS automático).
+#
+# 1. Troque musica.exemplo.com pelo seu domínio em deploy/Caddyfile.
+# 2. Copie deploy/.env.example para deploy/.env e preencha o que quiser usar.
+# 3. docker compose -f deploy/docker-compose.yml up -d --build
+#
+# O app fica preso em 127.0.0.1 dentro da rede Docker: só o Caddy fala com ele,
+# e só o Caddy abre as portas 80/443 na internet.
+name: cora-mp3
+services:
+  app:
+    container_name: cora-mp3
+    image: cora-mp3:latest
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    mem_limit: 2g
+    cpus: 1.5
+    env_file: .env
+    volumes:
+      - ./music:/downloads
+      - ./data:/data
+    environment:
+      DOWNTIFY_PORT: '8000'
+      # Opcional: cookies de uma conta secundária, se o YouTube pedir login.
+      # DOWNTIFY_COOKIES_FILE: /data/youtube-cookies.txt
+      TZ: America/Sao_Paulo
+    networks: [cora]
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    depends_on: [app]
+    networks: [cora]
+
+networks:
+  cora: {}
+volumes:
+  caddy-data: {}
